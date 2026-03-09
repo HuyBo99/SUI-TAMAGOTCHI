@@ -1,0 +1,11 @@
+# Chặn thư viện nặng
+node_modules/
+**/node_modules/
+
+# Chặn file build
+dist/
+build/
+*.DS_Store
+
+# Chặn file môi trường
+.env

@@ -1,0 +1,12 @@
+[package]
+name = "sui_tamagotchi"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+# Đây là dòng quan trọng nhất để tải thư viện SUI về
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+# Dòng này định nghĩa địa chỉ gói là 0x0 để chuẩn bị deploy
+sui_tamagotchi = "0x0"
